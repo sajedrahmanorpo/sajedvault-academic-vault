@@ -1,8 +1,26 @@
-<p align="center"><img src="assets/logo.svg" width="120" alt="SajedVault logo"></p>
+<p align="center"><img src="assets/logo.svg" width="160" alt="SajedVault logo"></p>
 
-# SajedVault
+<h1 align="center">SajedVault</h1>
 
 Personal college workspace for syllabus tracking, notes, code labs, blackboard, and PUKU AI search.
+
+<p align="center">
+  বাংলা · English
+</p>
+
+<p align="center">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E">
+  <img alt="local-first" src="https://img.shields.io/badge/local-first-20303c">
+</p>
+
+<p align="center">
+  <a href="https://sajed-vault-sajed8.vercel.app">
+    <img alt="Live site" src="https://img.shields.io/badge/Live%20site-e4573d?style=for-the-badge">
+  </a>
+  <a href="https://github.com/sajedrahmanorpo/sajedVault/archive/refs/heads/main.zip">
+    <img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-20303c?style=for-the-badge">
+  </a>
+</p>
 
 SajedVault is my personal college workspace, built by
 [Sajed Rahman](https://github.com/sajedrahmanorpo), a CSE student and developer
